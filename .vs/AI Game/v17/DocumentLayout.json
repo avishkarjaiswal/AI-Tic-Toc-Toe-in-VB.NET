@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\CODING\\~~Worked Projects\\AI Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WindowsApplication1\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\WindowsApplication1.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WindowsApplication1\\WindowsApplication1.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.Designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WindowsApplication1\\Form1.Designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WindowsApplication1.vbproj",
+              "DocumentMoniker": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\WindowsApplication1.vbproj",
+              "RelativeDocumentMoniker": "WindowsApplication1\\WindowsApplication1.vbproj",
+              "ToolTip": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\WindowsApplication1.vbproj",
+              "RelativeToolTip": "WindowsApplication1\\WindowsApplication1.vbproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-03-19T07:19:31.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\Form1.Designer.vb",
+              "ToolTip": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.Designer.vb",
+              "RelativeToolTip": "WindowsApplication1\\Form1.Designer.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-19T07:19:28.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\Form1.vb",
+              "ToolTip": "G:\\CODING\\~~Worked Projects\\AI Game\\WindowsApplication1\\Form1.vb",
+              "RelativeToolTip": "WindowsApplication1\\Form1.vb",
+              "ViewState": "AQIAAKsCAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-19T07:19:25.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
